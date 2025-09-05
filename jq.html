@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button id="btn">Click me</button>
+    <p id="p">
+      Lorem ipsum dolor sit amet <br />
+      consectetur, adipisicing elit.<br />
+      Maxime quisquam<br />
+      asperiores, veritatis atque<br />
+      quod magni fugit excepturi<br />
+      necessitatibus <br />
+      rerum distinctio. Harum est<br />
+      eveniet laborum, in ducimus asperiores<br />
+      voluptates voluptas iste?
+    </p>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+      //   $("document").ready(() => {
+      //     $.get("https://jsonplaceholder.typicode.com/todos/1", (data, error) => {
+      //       $("<h1></h1>").text(data.title).appendTo("body");
+      //       $("<p></p>").text("User id: "+data.userId).appendTo("body");
+      //     });
+      //   });
+      $("document").ready(() => {
+        $("#btn").click(() => {
+          $("#p").toggle(500);
+        });
+      });
+    </script>
+  </body>
+</html>
